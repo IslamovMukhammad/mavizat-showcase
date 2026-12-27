@@ -10,10 +10,10 @@ A quiet counter for dhikr (short phrases of remembrance, repeated and counted) t
 
 ## In numbers
 
-| | |
+| So far | Number |
 |---|---|
 | People who joined in the first two days | **498** |
-| People so far | **550+** |
+| People in total | **550+** |
 | Active people on the busiest day | **274** |
 | Taps counted | **230,000+** |
 
