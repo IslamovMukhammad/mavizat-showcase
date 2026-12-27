@@ -50,7 +50,7 @@ Designed and built by one person, with Claude Code as a coding assistant.
 
 ## About me
 
-**Muhammad Islamov**, Samarkand, Uzbekistan. I make small, calm apps for Telegram and macOS.
+**Muhammad Islamov**, Namangan, Uzbekistan. I make small, calm apps for Telegram and macOS.
 [GitHub](https://github.com/IslamovMukhammad) · [LinkedIn](https://www.linkedin.com/in/muhammad-islamov-45783b22b/)
 
 <sub>© 2026 Muhammad Islamov. Text and images may not be reused without permission.</sub>
