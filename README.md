@@ -13,11 +13,11 @@ A quiet counter for dhikr (short phrases of remembrance, repeated and counted) t
 | So far | Number |
 |---|---|
 | People who joined in the first two days | **498** |
-| People in total | **550+** |
-| Active people on the busiest day | **274** |
-| Taps counted | **230,000+** |
+| People in total | **900+** |
+| Active people on the busiest day | **440** |
+| Taps counted | **390,000+** |
 
-<sub>25–27 December 2026, before the official start on 1 January. Numbers are updated by hand.</sub>
+<sub>25–28 December 2026, before the official start on 1 January. Numbers are updated by hand.</sub>
 
 ## What it does
 
@@ -44,7 +44,7 @@ A quiet counter for dhikr (short phrases of remembrance, repeated and counted) t
 | App | TypeScript, Preact, Vite, Telegram Mini Apps |
 | Server | Postgres and edge functions on Supabase |
 | Hosting | Cloudflare |
-| Quality | 690+ automated tests |
+| Quality | 720+ automated tests |
 
 Designed and built by one person, with Claude Code as a coding assistant.
 
